@@ -1,5 +1,6 @@
 # multi-crop-disease-detection
 Detection of Health Conditions and Diseases of Multi-Crops Using Deep Learning and Machine Learning Models
+Live Deployment - https://harshith-plant-cnn.vercel.app
 
 ## Model Optimization and Size Reduction
 
